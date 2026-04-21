@@ -1,0 +1,69 @@
+#Estrutura geral
+Destination%Type%Content
+
+Nas mensagens destinadas a todos os clientes, usar userName = "AllResearchers" (Não inclui o admin)
+
+////////////////////////////////////////////////////////////
+
+#Registar cliente->admin
+Admin%Register%UserName%Password
+
+
+#Registar admin->cliente
+UserName%RegisterOutcome%Outcome Details
+
+////////////////////////////////////////////////////////////
+
+#Login (NOT PENDING) client->admin
+Admin%Login%UserName%Password
+
+
+#Login (NOT PENDING) admin->client
+UserName%LoginOutcome%Outcome Details
+
+////////////////////////////////////////////////////////////
+
+#AddPublication cliente->admin
+Admin%AddPublication%UserName%Id%Abstract2%Day%Month%Year%Doi%Project%Source%Title
+
+#AddPublication admin->cliente
+UserName%AddPublicationOutcome%Outcome Details
+
+////////////////////////////////////////////////////////////
+
+#RemovePublication cliente->admin
+Admin%RemovePublication%UserName%Id
+
+#RemovePublication admin->cliente
+UserName%RemovePublicationOutcome%Outcome Details
+
+////////////////////////////////////////////////////////////
+
+#UpdatePublication cliente->admin
+Admin%UpdatePublication%UserName%Id%Abstract2%Day%Month%Year%Doi%Project%Source%Title
+
+#UpdatePublication admin->cliente
+UserName%UpdatePublicationOutcome%Outcome Details
+
+////////////////////////////////////////////////////////////
+
+#AllPublications (NOT PENDING) client->admin
+Admin%AllPublications%UserName
+
+
+#AllPublications (NOT PENDING) admin->client
+UserName%AllPublicationsOutcome%StringWithAllInfo
+
+////////////////////////////////////////////////////////////
+
+#SpecificPublications (NOT PENDING) client->admin
+Admin%SpecificPublications%UserName%PublicationTitle
+
+
+#SpecificPublications (NOT PENDING) admin->client
+UserName%SpecificPublicationsOutcome%StringWithAllInfo
+
+////////////////////////////////////////////////////////////
+
+#RejectRequest (NOT PENDING) admin->client
+UserName%RejectRequest%StringWithAllInfo
